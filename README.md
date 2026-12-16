@@ -1,10 +1,13 @@
-# Análise de Alunos
+# 🎓 Painel de Desempenho Escolar
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-C73535?style=for-the-badge&logo=streamlit&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![openpyxl](https://img.shields.io/badge/openpyxl-527866?style=for-the-badge)
+
+## 📋 Sobre o projeto
 
 Aplicação desenvolvida em Python com Streamlit para visualizar e analisar o desempenho acadêmico a partir de uma planilha Excel. O projeto tem como objetivo transformar dados escolares em uma interface simples, intuitiva e útil para acompanhamento de resultados e identificação de padrões.
-
-## Visão Geral
-
-Este projeto foi construído como uma solução prática para explorar dados de alunos de forma visual e acessível. A ideia é demonstrar como a combinação de Python, análise de dados e dashboards interativos pode facilitar a interpretação de informações acadêmicas e apoiar a tomada de decisão.
 
 ## Por que este projeto?
 
@@ -16,14 +19,14 @@ Este projeto destaca habilidades relevantes para o mercado de tecnologia e dados
 - Organização de projetos com arquivos e estrutura simples
 - Documentação clara e profissional para apresentação em portfólio
 
-## Funcionalidades
+## ✨ Funcionalidades
 
 - Leitura de dados a partir de arquivo Excel
 - Visualização do desempenho dos alunos em uma interface interativa
 - Organização de informações para facilitar a leitura e interpretação
 - Estrutura preparada para evolução com novas métricas, filtros e relatórios
 
-## Tecnologias Utilizadas
+## 🛠️ Tecnologias
 
 - Python 3.13+
 - Streamlit
@@ -31,76 +34,53 @@ Este projeto destaca habilidades relevantes para o mercado de tecnologia e dados
 - OpenPyXL
 - PowerShell (Windows)
 
-## Estrutura do Projeto
+## 🗂️ Estrutura do projeto
 
 - `analise_alunos.py`: aplicação principal desenvolvida com Streamlit
 - `alunos_notas.xlsx`: arquivo com os dados dos alunos
 - `requirements.txt`: dependências do projeto
 - `README.md`: documentação do projeto
 
-## Pré-requisitos
+## 📦 Pré-requisitos
 
 Antes de executar o projeto, certifique-se de ter instalado:
 
 - Python 3.13 ou superior
 - PowerShell no Windows
 
-## Como executar
+## 🚀 Como executar
 
-### 1. Criar ambiente virtual
+No PowerShell, execute os comandos abaixo na raiz do projeto.
 
 ```powershell
 python -m venv .venv
-
-### 2. Ativar ambiente virtual
-
-```powershell
 .\.venv\Scripts\Activate.ps1
-
-### 3. Instalar dependências
-
-pip install -r requirements.txt
-
-### 4. Rodar a aplicação
-
+python -m pip install -r requirements.txt
 streamlit run analise_alunos.py
+```
 
-### Como usar
+Coloque `alunos_notas.xlsx` na raiz do projeto e abra o endereço local exibido pelo Streamlit. Se a ativação do ambiente virtual estiver bloqueada, você pode executar os módulos diretamente com `.\.venv\Scripts\python.exe`.
 
-Coloque o arquivo alunos_notas.xlsx na raiz do projeto.
+## Dependências principais
 
-Execute a aplicação com o comando acima.
-Acesse o endereço local fornecido pelo Streamlit no navegador.
-Dependências principais
-altair==6.1.0
-pandas==3.0.2
-streamlit==1.57.0
-openpyxl==3.1.2
+| Dependência | Versão |
+| --- | --- |
+| Altair | `6.1.0` |
+| pandas | `3.0.2` |
+| Streamlit | `1.57.0` |
+| openpyxl | `3.1.2` |
 
-### Observações 
+## 🔮 Próximos passos
 
-Caso o PowerShell bloqueie a execução de scripts, execute:
+- Adicionar filtros por turma, período ou aluno.
+- Incluir gráficos comparativos de desempenho.
+- Exportar relatórios em PDF ou Excel.
+- Integrar com bancos de dados ou APIs.
 
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+## 👨‍💻 Desenvolvedor
 
-### Objetivo do Projeto 
+**Cleverson dos Passos**
 
-Este projeto demonstra uma abordagem prática para:
-
-analisar dados com Python
-construir interfaces interativas com Streamlit
-transformar informações em insights visuais
-mostrar capacidade técnica em projetos com foco em usabilidade e clareza
-
-### Próximos passos
-
-Algumas melhorias futuras podem incluir:
-
-filtros por turma, período ou aluno
-gráficos comparativos de desempenho
-exportação de relatórios em PDF ou Excel
-integração com banco de dados ou APIs
-
-### Conclusão 
-
-Este projeto representa uma aplicação objetiva de Python para análise de dados e desenvolvimento de dashboards, com potencial para crescer em complexidade e relevância técnica. É uma boa demonstração de um perfil com foco em dados, automação e soluções práticas.
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
