@@ -7,7 +7,16 @@
 
 ## 📋 Sobre o projeto
 
-Aplicação desenvolvida em Python com Streamlit para visualizar e analisar o desempenho acadêmico a partir de uma planilha Excel. O projeto tem como objetivo transformar dados escolares em uma interface simples, intuitiva e útil para acompanhamento de resultados e identificação de padrões.
+O **Painel de Desempenho Escolar** transforma uma planilha de notas em uma visão do desempenho da turma e da evolução individual dos alunos.
+
+### Como funciona na prática
+
+1. A aplicação lê as quatro primeiras colunas de notas identificadas na planilha. Por aluno, calcula média, desvio padrão, diferença entre a maior e a menor nota e evolução da primeira para a quarta nota.
+2. No painel, ajuste a média de corte para simular diferentes critérios de aprovação e observe como mudam os totais e a taxa de aprovação.
+
+### Como o projeto é construído
+
+O pandas calcula os indicadores, o Altair produz os gráficos e o Streamlit apresenta tabelas e métricas no navegador.
 
 ## Por que este projeto?
 
