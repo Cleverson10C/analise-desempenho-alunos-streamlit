@@ -45,10 +45,13 @@ Este projeto destaca habilidades relevantes para o mercado de tecnologia e dados
 
 ## 🗂️ Estrutura do projeto
 
-- `analise_alunos.py`: aplicação principal desenvolvida com Streamlit
-- `alunos_notas.xlsx`: arquivo com os dados dos alunos
-- `requirements.txt`: dependências do projeto
-- `README.md`: documentação do projeto
+```text
+analise-desempenho-alunos-streamlit/
+├── analise_alunos.py  # Calcula métricas e apresenta o painel Streamlit
+├── alunos_notas.xlsx  # Planilha de entrada com os alunos e suas notas
+├── requirements.txt   # Dependências de análise de dados e visualização
+└── README.md          # Documentação do projeto
+```
 
 ## 📦 Pré-requisitos
 
